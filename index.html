@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAINTS Consultancy | Talks &amp; Sessions on Sustainable AI for Sciences</title>
+  <meta name="description" content="Talks, workshops and advisory on Sustainable AI for Sciences by Raghavendra Selvan, author of the book Sustainable AI (O'Reilly).">
+  <link rel="canonical" href="https://consult.saintslab.org/">
+  <meta property="og:title" content="SAINTS Consultancy">
+  <meta property="og:description" content="Talks, workshops and advisory on Sustainable AI for Sciences.">
+  <meta property="og:url" content="https://consult.saintslab.org/">
+  <meta property="og:image" content="https://consult.saintslab.org/cover.png">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --primary: #0284c7;
+      --secondary: #059669;
+      --hero: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f2027 100%);
+      --accent: linear-gradient(135deg, #0ea5e9, #10b981);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--primary); }
+
+    header.hero {
+      background: var(--hero);
+      color: #fff;
+      padding: 80px 20px 70px;
+      text-align: center;
+      border-bottom: 4px solid #10b981;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      background: var(--accent);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+    .hero .tagline { font-size: 1.25rem; font-weight: 300; color: #cbd5e1; }
+    .hero .lead { max-width: 720px; margin: 24px auto 0; color: #e2e8f0; font-size: 1.05rem; }
+    .hero nav { margin-top: 32px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      color: #fff;
+      background: var(--accent);
+      transition: opacity .2s;
+    }
+    .btn:hover { opacity: .9; }
+    .btn.ghost { background: transparent; border: 1px solid #94a3b8; color: #e2e8f0; }
+    .btn.dark { background: #0f172a; }
+
+    main { max-width: 1000px; margin: 0 auto; padding: 60px 20px 20px; }
+    section { margin-bottom: 64px; }
+    h2 { font-size: 1.75rem; font-weight: 700; margin-bottom: 12px; text-align: center; }
+    .sub { text-align: center; color: var(--muted); max-width: 720px; margin: 0 auto 36px; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
+    .card {
+      background: var(--card);
+      padding: 32px 28px;
+      border-radius: 16px;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,.06), 0 2px 4px -1px rgba(0,0,0,.04);
+      border-top: 4px solid #10b981;
+    }
+    .card h3 { font-size: 1.2rem; margin-bottom: 10px; }
+    .card p, .card li { color: var(--muted); font-size: .97rem; }
+    .card ul { padding-left: 1.1rem; margin-top: 10px; }
+
+    .topics { max-width: 760px; margin: 0 auto; columns: 2 280px; column-gap: 40px; color: var(--muted); padding-left: 1.2rem; }
+    .topics li { margin-bottom: 8px; break-inside: avoid; }
+
+    .book {
+      display: flex; gap: 40px; align-items: center; flex-wrap: wrap; justify-content: center;
+      background: var(--card); border-radius: 16px; padding: 40px 30px;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,.06);
+    }
+    .book img { width: 200px; max-width: 70%; height: auto; border-radius: 6px; box-shadow: 0 10px 25px rgba(0,0,0,.2); }
+    .book .text { flex: 1 1 320px; max-width: 520px; }
+    .book h2 { text-align: left; margin-bottom: 4px; }
+    .book .by { color: var(--muted); margin-bottom: 14px; }
+    .book p { color: var(--muted); margin-bottom: 14px; }
+    .book .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+
+    .about { max-width: 760px; margin: 0 auto; text-align: center; color: var(--muted); }
+    .about p + p { margin-top: 12px; }
+
+    .contact {
+      background: var(--hero); color: #fff; padding: 44px 30px; border-radius: 16px; text-align: center;
+    }
+    .contact h2 { color: #fff; }
+    .contact p { color: #cbd5e1; margin: 0 auto 22px; max-width: 560px; }
+
+    footer {
+      text-align: center; padding: 36px 20px; margin-top: 40px;
+      background: #fff; border-top: 1px solid #e2e8f0; color: var(--muted); font-size: .9rem;
+    }
+    footer p + p { margin-top: 6px; }
+
+    @media (max-width: 600px) { .hero h1 { font-size: 2.2rem; } .book h2 { text-align: center; } .book .by { text-align: center; } }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <h1>SAINTS Consultancy</h1>
+    <div class="tagline">Sustainable Artificial Intelligence for Sciences</div>
+    <p class="lead">Talks, workshops and advisory for research teams, organisations and conferences that want AI to be useful <em>and</em> resource-efficient. Led by Raghavendra Selvan, author of <a href="#book" style="color:#7dd3fc">Sustainable AI</a>.</p>
+    <nav aria-label="Primary">
+      <a class="btn" href="#contact">Invite me to speak</a>
+      <a class="btn ghost" href="#offerings">What I offer</a>
+      <a class="btn ghost" href="#book">The book</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="offerings">
+      <h2>Talks &amp; sessions</h2>
+      <p class="sub">I mainly run sessions and give talks on Sustainable AI for Sciences, tailored to the audience: researchers, practitioners, students or decision makers.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Keynotes &amp; talks</h3>
+          <p>Conference keynotes, invited talks and seminars on the environmental footprint of AI and how to reduce it, grounded in research and practice.</p>
+        </div>
+        <div class="card">
+          <h3>Workshops &amp; courses</h3>
+          <p>Hands-on sessions for research groups and teams, from a short introduction to a full-day workshop, on measuring and reducing the cost of AI.</p>
+        </div>
+        <div class="card">
+          <h3>Advisory</h3>
+          <p>Focused guidance on resource-efficient models and carbon-aware AI infrastructure for scientific applications, including model compression and quantization.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="topics">
+      <h2>Typical topics</h2>
+      <p class="sub">Sessions are adapted to the audience and time available.</p>
+      <ul class="topics">
+        <li>The footprint of AI: energy, carbon, water and hardware</li>
+        <li>Measuring and reporting the cost of machine learning, e.g. with <a href="https://github.com/lfwa/carbontracker">Carbontracker</a></li>
+        <li>Efficient deep learning: compression, pruning and quantization</li>
+        <li>Data frugality and resource-aware experimentation</li>
+        <li>Sustainable AI for scientific research</li>
+        <li>Making responsible choices when building and deploying AI</li>
+      </ul>
+    </section>
+
+    <section id="book">
+      <div class="book">
+        <img src="cover.png" alt="Cover of the book Sustainable AI: Tools for Moving Toward Green AI">
+        <div class="text">
+          <h2>Sustainable AI</h2>
+          <p class="by">Tools for Moving Toward Green AI &middot; Raghavendra Selvan &middot; O'Reilly</p>
+          <p>A practical guide to making deep learning efficient and accessible. It lays out the environmental and economic costs of conventional approaches and presents tools for moving toward green AI. Talks and workshops can be built around the book.</p>
+          <p>All proceeds the author receives from the book go to grassroots climate justice movements in the majority world.</p>
+          <div class="actions">
+            <a class="btn" href="https://www.amazon.com/Sustainable-AI-Tools-Moving-Toward-ebook/dp/B0FVBMGKTX" rel="noopener">Get the book</a>
+            <a class="btn dark" href="https://raghavian.saintslab.org/sustainable-ai/">Book website</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="about">
+        <p>Raghavendra Selvan is a Tenure-Track Assistant Professor at the Machine Learning Section, Department of Computer Science, University of Copenhagen. His research spans efficient machine learning, ML for sciences and medical image analysis.</p>
+        <p>SAINTS Consultancy is his independent practice for talks, training and advisory. Academic work happens at the <a href="https://saintslab.org/">SAINTS Lab</a>.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact">
+        <h2>Let's talk</h2>
+        <p>For speaking invitations, workshops, advisory or other enquiries, send me a short note about your audience, format and dates.</p>
+        <a class="btn" href="mailto:consult@saintslab.org?subject=SAINTS%20Consultancy">consult@saintslab.org</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SAINTS Consultancy &middot; Copenhagen, Denmark</p>
+    <p>CVR 45459756</p>
+  </footer>
+
+</body>
+</html>
